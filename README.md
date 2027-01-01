@@ -1,12 +1,12 @@
 <!-- To display this on your GitHub profile, save it as README.md in the root of the public QUOCTHINH05/QUOCTHINH05 repository. -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&amp;color=0:102337,55:10445B,100:096D6A&amp;height=155&amp;text=%C4%90%E1%BB%97%20Qu%E1%BB%91c%20Th%E1%BB%8Bnh&amp;fontSize=51&amp;fontColor=FFFFFF&amp;fontAlignY=39&amp;desc=Web%20Development%20%20%C2%B7%20%20Applied%20AI%20%20%C2%B7%20%20Data%20Science&amp;descSize=21&amp;descAlignY=71&amp;animation=none" alt="Đỗ Quốc Thịnh • Web Development, Applied NLP and LLMs ">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&amp;color=0:102337,55:10445B,100:096D6A&amp;height=155&amp;text=%C4%90%E1%BB%97%20Qu%E1%BB%91c%20Th%E1%BB%8Bnh&amp;fontSize=51&amp;fontColor=FFFFFF&amp;fontAlignY=39&amp;desc=Web%20Development%2C%20Applied%20NLP%20and%20LLMs&amp;descSize=21&amp;descAlignY=71&amp;animation=none" alt="Đỗ Quốc Thịnh • Web Development, Applied NLP and LLMs">
 </p>
 
 **Hi there, I’m Thịnh** I’m a student at the University of Science, VNU-HCM. I build **educational web apps** and **AI chatbots**.
 
-I work on **data processing**, **optical character recognition (OCR)**, and **Applied NLP**. I’m also exploring **RAG** so LLMs can draw on specific documents when answering questions.
+I work on **data processing**, **optical character recognition (OCR)**, and **natural language processing (NLP)**. I’m also exploring **retrieval-augmented generation (RAG)** so large language models (LLMs) can draw on specific documents when answering questions.
 
 ## Tech stack
 
