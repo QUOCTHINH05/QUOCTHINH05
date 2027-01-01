@@ -6,9 +6,7 @@
 
 **Hi there, I’m Thịnh** I’m a student at the University of Science, VNU-HCM. I build **educational web apps** and **AI chatbots**.
 
-I turned my Chinese vocabulary notes into a searchable dictionary. When I forget how to write “to review” in Chinese, I can type the Vietnamese phrase *ôn tập* without accents (`on tap`) and find **复习** (*fùxí*).
-
-I work on **data processing**, **optical character recognition (OCR)**, and **natural language processing (NLP)**. I’m also exploring **retrieval-augmented generation (RAG)** so large language models (LLMs) can draw on specific documents when answering questions.
+I work on **data processing**, **optical character recognition (OCR)**, and **Applied NLP**. I’m also exploring **RAG** so LLMs can draw on specific documents when answering questions.
 
 ## Tech stack
 
@@ -37,10 +35,13 @@ I built HSK Mastery for Vietnamese speakers learning Chinese. It covers **4,000+
 ## GitHub activity
 
 <p align="center">
-  <a href="https://github.com/QUOCTHINH05"><img src="https://streak-stats.demolab.com/?user=QUOCTHINH05&amp;locale=en&amp;hide_border=true&amp;border_radius=14&amp;background=102337&amp;ring=54DCC9&amp;fire=FFBA74&amp;currStreakLabel=54DCC9&amp;sideLabels=A2D6FE&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=B7C7DA&amp;stroke=315069&amp;card_width=570&amp;date_format=M%20j%2C%20Y&amp;disable_animations=true" alt="Total GitHub contributions, current streak and longest streak"></a>
+  <img width="100%" src="https://streak-stats.demolab.com/?user=QUOCTHINH05&amp;timezone=Asia%2FHo_Chi_Minh&amp;locale=en&amp;date_format=j%20M%20Y&amp;hide_border=true&amp;border_radius=14&amp;background=15,0E2034,0D3B4E,09504F&amp;stroke=376576&amp;ring=52E6CF&amp;fire=FFBC69&amp;currStreakLabel=68F7D9&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;sideLabels=A3DAFC&amp;dates=CCDCE9&amp;card_width=555&amp;disable_animations=true" alt="Total contributions since I joined GitHub, current streak and longest streak with date ranges">
 </p>
+
 <p align="center">
-  <a href="https://github.com/search?q=author%3AQUOCTHINH05&amp;type=commits"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%3AQUOCTHINH05%26per_page%3D1&amp;query=%24.total_count&amp;label=Public%20commits&amp;style=for-the-badge&amp;color=0A726C&amp;labelColor=102337&amp;logo=github&amp;logoColor=white" alt="Public commits by QUOCTHINH05 on default branches"></a>
+  <a href="https://github.com/search?q=author%3AQUOCTHINH05&amp;type=commits"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%3AQUOCTHINH05%26per_page%3D1&amp;query=%24.total_count&amp;label=Public%20commits&amp;style=for-the-badge&amp;color=0A726C&amp;labelColor=102337&amp;logo=github&amp;logoColor=white" alt="Public commits on default branches"></a>
+  <a href="https://github.com/QUOCTHINH05?tab=repositories&amp;sort=stargazers"><img src="https://img.shields.io/github/stars/QUOCTHINH05?style=for-the-badge&amp;logo=github&amp;logoColor=FFCF70&amp;label=Stars%20received&amp;labelColor=102337&amp;color=0A726C" alt="Stars received across my public repositories"></a>
+  <img src="https://komarev.com/ghpvc/?username=QUOCTHINH05&amp;label=Profile+views&amp;color=0A726C&amp;style=for-the-badge" alt="Profile views counted by Komarev">
 </p>
 
 ---
