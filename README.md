@@ -6,17 +6,49 @@
 
 **Hi there, I’m Thịnh** I’m a student at the University of Science, VNU-HCM. I build **educational web apps** and **AI chatbots**.
 
-I work on **data processing**, **optical character recognition (OCR)**, and **natural language processing (NLP)**. I’m also exploring **retrieval-augmented generation (RAG)** so large language models (LLMs) can draw on specific documents when answering questions.
+I work on **data processing**, **optical character recognition (OCR)**, and **natural language processing (NLP)**. I’m also exploring **retrieval-augmented generation (RAG)** so LLMs can draw on specific documents when answering questions.
 
 ## Tech stack
 
-![Python](https://img.shields.io/badge/Python-102337?style=for-the-badge&logo=python&logoColor=FFDA61)
-![C++](https://img.shields.io/badge/C%2B%2B-102337?style=for-the-badge&logo=cplusplus&logoColor=79BDF6)
-![HTML](https://img.shields.io/badge/HTML-102337?style=for-the-badge&logo=html5&logoColor=FF855F)
-![CSS](https://img.shields.io/badge/CSS-102337?style=for-the-badge&logo=css&logoColor=67C7FF)
-![JavaScript](https://img.shields.io/badge/JavaScript-102337?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Microsoft SQL Server (MSSQL)](https://img.shields.io/badge/SQL%20Server%20%28MSSQL%29-102337?style=for-the-badge)
-![MongoDB](https://img.shields.io/badge/MongoDB-102337?style=for-the-badge&logo=mongodb&logoColor=62E89E)
+<p align="center">
+  <strong>Languages &amp; Core</strong><br>
+  <img src="https://img.shields.io/badge/Python-163C57?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/LaTeX-007578?style=for-the-badge&amp;logo=latex&amp;logoColor=white" alt="LaTeX">
+  <img src="https://img.shields.io/badge/C%2B%2B-075BA8?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/HTML-CE431E?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-5A42B4?style=for-the-badge&amp;logo=css&amp;logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=151823" alt="JavaScript">
+  <img src="https://img.shields.io/badge/SQL-306789?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48ZWxsaXBzZSBjeD0iMTIiIGN5PSI1IiByeD0iOSIgcnk9IjMiLz48cGF0aCBkPSJNMyA1djE0YTkgMyAwIDAwMTggMFY1TTMgMTJhOSAzIDAgMDAxOCAwIi8%2BPC9zdmc%2B" alt="SQL">
+</p>
+
+<p align="center">
+  <strong>AI, NLP &amp; Data Science</strong><br>
+  <img src="https://img.shields.io/badge/TensorFlow-E96500?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/PyTorch-DC4328?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/Scikit--Learn-DB7705?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" alt="Scikit-Learn">
+  <img src="https://img.shields.io/badge/Pandas-17065A?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/NumPy-073C51?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy">
+  <br>
+  <img src="https://img.shields.io/badge/Matplotlib-008789?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Matplotlib">
+  <img src="https://img.shields.io/badge/Seaborn-2871B6?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Seaborn">
+</p>
+
+<p align="center">
+  <strong>Tools &amp; Workflows</strong><br>
+  <img src="https://img.shields.io/badge/Git-DA4629?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Kaggle-007CA8?style=for-the-badge&amp;logo=kaggle&amp;logoColor=white" alt="Kaggle">
+  <img src="https://img.shields.io/badge/VS%20Code-0078C4?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48cGF0aCBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSJub25lIiBkPSJNMTcgMUw3IDEwIDMgNyAwIDkgNSAxMyAwIDE3IDMgMTkgNyAxNiAxNyAyNCAyMyAyMlYzWk0xNyA3VjE4TDEwIDEzWiIgZmlsbC1ydWxlPSJldmVub2RkIi8%2BPC9zdmc%2B" alt="VS Code">
+  <img src="https://img.shields.io/badge/GitHub-181A1F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/Docker-116FCB?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Colab-FFBF36?style=for-the-badge&amp;logo=googlecolab&amp;logoColor=20252F" alt="Colab">
+  <img src="https://img.shields.io/badge/Codex-195B59?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48cGF0aCBkPSJNNSA2bDYgNi02IDZtNyAwaDgiIHN0cm9rZS13aWR0aD0iMi44Ii8%2BPC9zdmc%2B" alt="Codex">
+</p>
+
+<p align="center">
+  <strong>Databases</strong><br>
+  <img src="https://img.shields.io/badge/MSSQL-AA2534?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48ZWxsaXBzZSBjeD0iMTIiIGN5PSI1IiByeD0iOSIgcnk9IjMiLz48cGF0aCBkPSJNMyA1djE0YTkgMyAwIDAwMTggMFY1TTMgMTJhOSAzIDAgMDAxOCAwIi8%2BPC9zdmc%2B" alt="Microsoft SQL Server (MSSQL)">
+  <img src="https://img.shields.io/badge/MongoDB-18794B?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB">
+</p>
 
 ## Featured projects
 
